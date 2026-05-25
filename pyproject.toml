@@ -1,0 +1,16 @@
+[project]
+name = "dz-dsml-01"
+version = "0.1.0"
+description = "Data Science and Machine Learning DZ 01"
+authors = [
+    {name = "vol0dumur",email = "volodymur@gmail.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pathlib (>=1.0.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
